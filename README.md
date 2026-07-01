@@ -9,3 +9,4 @@ This repository is for learning Git with ChatGPT.
 - Repository
 
 This is my second line.
+This is my third line.
